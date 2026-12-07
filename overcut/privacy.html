@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Overcut — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f7;
+      --text: #111111;
+      --muted: #595959;
+      --border: #e5e5e5;
+      --accent: #16a34a;
+      --accent-soft: #dcfce7;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0f0f;
+        --surface: #1a1a1a;
+        --text: #f3f3f3;
+        --muted: #a3a3a3;
+        --border: #2a2a2a;
+        --accent: #22c55e;
+        --accent-soft: #052e16;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+        "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(8px);
+    }
+
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--text);
+      color: var(--text);
+    }
+
+    .lang-btn.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.3;
+      margin: 0 0 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .meta div {
+      margin: 2px 0;
+    }
+
+    .meta strong {
+      color: var(--text);
+    }
+
+    h2 {
+      font-size: 19px;
+      margin: 34px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 16px;
+      margin: 20px 0 8px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 16px 0 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 540px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface);
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">Overcut</div>
+      <nav class="lang-switch" aria-label="Language Switcher">
+        <button class="lang-btn" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="ja">日本語</button>
+        <button class="lang-btn" data-lang="ko">한국어</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== ENGLISH ==================== -->
+    <article id="lang-en" class="lang-section" lang="en">
+      <h1>Overcut Privacy Policy</h1>
+      <div class="meta">
+        <div><strong>Effective Date:</strong> December 7, 2026</div>
+        <div><strong>Last Updated:</strong> December 7, 2026</div>
+        <div><strong>Applicable App:</strong> Overcut</div>
+        <div><strong>Contact:</strong> <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></div>
+      </div>
+
+      <p>Thank you for playing <strong>Overcut</strong>. We respect your privacy and are committed to being transparent about how information is handled when you use our app.</p>
+
+      <h2>1. Summary: No Personal Account, No Tracking</h2>
+      <ul>
+        <li>Overcut <strong>does not require account registration or sign-in</strong>.</li>
+        <li>We <strong>do not collect</strong> personally identifiable information such as your name, phone number, precise location, contacts, photos, camera, microphone, or health data.</li>
+        <li>We <strong>do not track you across apps or websites</strong>, do not access Apple's Advertising Identifier (IDFA), and <strong>never sell your data</strong> to third parties.</li>
+      </ul>
+
+      <h2>2. Information We Collect &amp; How We Use It</h2>
+      <p>To keep the app running reliably, diagnose crashes, and improve puzzle balance, we collect only limited technical data that is <strong>not linked to your identity</strong> and <strong>not used for tracking</strong>:</p>
+
+      <h3>2.1 Product Interaction &amp; Usage Analytics (Firebase Analytics)</h3>
+      <ul>
+        <li><strong>What is collected:</strong> Anonymous gameplay events (onboarding progress, level starts/completions/exits, move counts, completion time, star ratings, hint/undo/reset usage, theme switches, paywall views and taps), non-personal app states (Pro status, in-game rank, total levels cleared grouped in ranges, active theme, app language, release channel), as well as an anonymous App Instance ID and approximate location (country/city level inferred from IP address) processed automatically by Firebase.</li>
+        <li><strong>Why:</strong> To understand difficulty curves, identify usability issues, and improve the overall gameplay experience.</li>
+      </ul>
+
+      <h3>2.2 Purchase Status Events (StoreKit &amp; Firebase Analytics)</h3>
+      <ul>
+        <li><strong>What is collected:</strong> Anonymous outcome events (success, cancelled, or failed) for in-app purchases (such as the one-time <code>Overcut Pro</code> unlock) and purchase restorations.</li>
+        <li><strong>Payment Security:</strong> All transactions are processed directly by Apple via the App Store (StoreKit). We <strong>never receive or store</strong> your payment card details, billing address, or Apple Account credentials.</li>
+        <li><strong>Why:</strong> To verify Pro unlock status and troubleshoot purchase or restoration issues.</li>
+      </ul>
+
+      <h3>2.3 Crash &amp; Diagnostic Data (Firebase Crashlytics)</h3>
+      <ul>
+        <li><strong>What is collected:</strong> Crash stack traces, device model, OS version, and non-personal gameplay context (such as current play mode and level ID) when an unexpected crash or error occurs.</li>
+        <li><strong>Why:</strong> To diagnose bugs and improve app stability.</li>
+      </ul>
+
+      <h2>3. Local Storage &amp; iCloud Sync</h2>
+      <ul>
+        <li><strong>On-Device Storage (<code>UserDefaults</code>):</strong> Your puzzle progress, star records, daily challenge streaks, endless progress, theme/audio preferences, and Pro unlock status are stored locally on your device.</li>
+        <li><strong>Apple iCloud Sync (<code>NSUbiquitousKeyValueStore</code>):</strong> If iCloud is enabled on your device, your game progress and preferences automatically sync across your iPhone and iPad using your personal iCloud storage. This data is managed by Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>, and we do not have direct access to your iCloud account.</li>
+      </ul>
+
+      <h2>4. Advertising</h2>
+      <ul>
+        <li>The current version of Overcut <strong>does not integrate any third-party advertising SDKs and does not display third-party personalized ads</strong>.</li>
+        <li>If third-party advertising is introduced in a future release, we will update this Privacy Policy beforehand and request consent where required by law (including Apple's App Tracking Transparency framework).</li>
+      </ul>
+
+      <h2>5. Sharing &amp; Support Communications</h2>
+      <ul>
+        <li><strong>Share Cards:</strong> Result and rank share cards are generated locally on your device and shared only through the native iOS share sheet when you explicitly choose to share them.</li>
+        <li><strong>Support Emails:</strong> If you email us at <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a>, we use your email address and the information you provide (such as app version and issue details) solely to respond to your inquiry and provide support.</li>
+      </ul>
+
+      <h2>6. Third-Party Service Providers</h2>
+      <p>We rely on the following trusted third-party services for analytics, crash reporting, payments, and sync:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Provider</th>
+              <th>Purpose</th>
+              <th>Privacy Policy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Firebase Analytics</td>
+              <td>Google LLC</td>
+              <td>Anonymous product interaction &amp; usage analytics</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></td>
+            </tr>
+            <tr>
+              <td>Firebase Crashlytics</td>
+              <td>Google LLC</td>
+              <td>Crash diagnostics &amp; stability monitoring</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></td>
+            </tr>
+            <tr>
+              <td>Apple StoreKit / iCloud</td>
+              <td>Apple Inc.</td>
+              <td>In-app purchase processing &amp; cross-device sync</td>
+              <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>7. Data Retention &amp; Your Choices</h2>
+      <ul>
+        <li><strong>Local Data:</strong> Uninstalling Overcut removes all locally stored game data from your device.</li>
+        <li><strong>iCloud Sync:</strong> You can disable iCloud sync for Overcut at any time in iOS/iPadOS <strong>Settings → Apple Account → iCloud</strong>.</li>
+        <li><strong>Analytics &amp; Diagnostics:</strong> Data processed by Firebase is not linked to your personal identity and is automatically purged according to Firebase's standard retention policies.</li>
+        <li><strong>Support Emails:</strong> You may request deletion of any support emails you sent us by contacting <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a>.</li>
+      </ul>
+
+      <h2>8. Children's Privacy</h2>
+      <p>Overcut is designed for puzzle players of all ages. We do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction, such as 14 in South Korea or 16 in the EEA). If you are a parent or guardian and believe your child has sent us personal information via email without consent, please contact <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a> and we will promptly delete it.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in our app or legal requirements. Any updates will be posted on this page with a revised "Last Updated" date.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have any questions or privacy-related requests, please contact us at: <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></p>
+    </article>
+
+    <!-- ==================== CHINESE ==================== -->
+    <article id="lang-zh" class="lang-section" lang="zh-Hans">
+      <h1>Overcut 隐私政策</h1>
+      <div class="meta">
+        <div><strong>生效日期：</strong>2026-12-07</div>
+        <div><strong>最后更新：</strong>2026-12-07</div>
+        <div><strong>适用应用：</strong>Overcut（多边形异或拼图）</div>
+        <div><strong>联系邮箱：</strong><a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></div>
+      </div>
+
+      <p>感谢您游玩 <strong>Overcut</strong>。我们非常重视您的隐私与数据安全。本隐私政策旨在清晰、透明地说明当您使用 Overcut 时，我们如何收集、使用、存储及保护相关信息。</p>
+
+      <h2>1. 概述：我们不收集您的个人身份信息</h2>
+      <ul>
+        <li>Overcut <strong>无需注册账号或登录</strong>即可完整游玩。</li>
+        <li>我们<strong>不收集</strong>您的姓名、手机号码、精准地理位置、通讯录、照片库内容、相机、麦克风或健康等个人敏感信息。</li>
+        <li>我们<strong>不进行跨应用或跨网站追踪（No Tracking）</strong>，不读取广告标识符（IDFA），也<strong>不会向任何第三方出售您的数据</strong>。</li>
+      </ul>
+
+      <h2>2. 我们收集的信息及用途</h2>
+      <p>为保障应用正常运行、排查崩溃并优化关卡体验，我们仅收集以下<strong>不关联您个人身份（Not Linked to You）</strong>的技术数据：</p>
+
+      <h3>2.1 产品交互与使用统计（Firebase Analytics）</h3>
+      <ul>
+        <li><strong>收集内容：</strong>匿名化的游戏交互事件（新手引导进度、关卡开始/通关/退出、步数、耗时、星级、提示/撤销/重置使用次数、主题切换、付费墙展示与点击）、非个人化聚合状态属性（是否解锁 Pro、游戏职衔、累计通关区间、当前主题、应用语言、发布渠道），以及 Firebase 默认处理的匿名应用实例标识符（App Instance ID）和基于 IP 推断的大致位置（国家/城市级别）。</li>
+        <li><strong>使用目的：</strong>分析关卡难度曲线、发现设计瓶颈并持续优化游戏体验。</li>
+      </ul>
+
+      <h3>2.2 购买状态事件（StoreKit &amp; Firebase Analytics）</h3>
+      <ul>
+        <li><strong>收集内容：</strong>应用内购买（如 <code>Overcut Pro</code> 一次性买断）及“恢复购买”的匿名结果状态（成功、取消或失败）。</li>
+        <li><strong>支付安全说明：</strong>所有付款流程均由 Apple App Store（StoreKit）直接处理，我们<strong>无法获取也不会存储</strong>您的银行卡号、账单地址或 Apple 账户密码。</li>
+        <li><strong>使用目的：</strong>核验 Pro 权益状态并排查购买/恢复过程中的技术异常。</li>
+      </ul>
+
+      <h3>2.3 崩溃与诊断日志（Firebase Crashlytics）</h3>
+      <ul>
+        <li><strong>收集内容：</strong>应用发生崩溃或非预期错误时的技术堆栈信息、设备型号、操作系统版本，以及崩溃发生时所处的玩法模式与关卡编号。</li>
+        <li><strong>使用目的：</strong>定位并修复程序缺陷，提升应用稳定性。</li>
+      </ul>
+
+      <h2>3. 本地存储与 iCloud 同步</h2>
+      <ul>
+        <li><strong>设备本地存储（<code>UserDefaults</code>）：</strong>您的关卡进度、星级记录、每日挑战连胜与补签记录、无尽模式进度、主题与音效设置、Pro 解锁状态缓存均保存在您的设备本地。</li>
+        <li><strong>Apple iCloud 同步（<code>NSUbiquitousKeyValueStore</code>）：</strong>如果您在设备上开启了 iCloud，系统会自动将上述游戏进度与偏好设置同步至您的个人 iCloud 空间，以便在您的 iPhone 与 iPad 之间无缝接续游玩。该数据由 Apple 托管并受 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a> 保护，开发者无法直接访问您的 iCloud 账户数据。</li>
+      </ul>
+
+      <h2>4. 广告说明</h2>
+      <ul>
+        <li>当前版本的 Overcut <strong>未集成第三方广告网络 SDK，不展示第三方个性化广告</strong>。</li>
+        <li>若未来版本计划引入第三方广告服务，我们将在上线前更新本隐私政策，并严格遵循 Apple App Tracking Transparency（ATT）及适用隐私法规向您履行告知与授权义务。</li>
+      </ul>
+
+      <h2>5. 分享与意见反馈</h2>
+      <ul>
+        <li><strong>战绩分享：</strong>当您主动生成并分享战绩卡时，图片在您的设备本地渲染，并通过 iOS 系统原生分享面板交由您选择的应用处理，我们不会上传您的分享图片。</li>
+        <li><strong>邮件反馈：</strong>当您主动通过 <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a> 联系我们时，我们会收到您的发件邮箱及邮件中主动提供的信息（例如应用版本号与问题描述），且仅用于回复您的咨询和协助排查问题。</li>
+      </ul>
+
+      <h2>6. 第三方服务提供商</h2>
+      <p>我们使用以下受信任的第三方基础设施来提供统计分析、崩溃诊断与云同步能力：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>服务名称</th>
+              <th>提供方</th>
+              <th>用途</th>
+              <th>隐私政策</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Firebase Analytics</td>
+              <td>Google LLC</td>
+              <td>匿名产品交互与使用统计</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 隐私说明</a></td>
+            </tr>
+            <tr>
+              <td>Firebase Crashlytics</td>
+              <td>Google LLC</td>
+              <td>崩溃日志与稳定性诊断</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 隐私说明</a></td>
+            </tr>
+            <tr>
+              <td>Apple StoreKit / iCloud</td>
+              <td>Apple Inc.</td>
+              <td>应用内购买结算与跨设备进度同步</td>
+              <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>7. 数据保留与您的控制权</h2>
+      <ul>
+        <li><strong>清除本地数据：</strong>卸载 Overcut 即可彻底删除保存在当前设备上的本地游戏数据。</li>
+        <li><strong>关闭云同步：</strong>您可随时在 iOS/iPadOS 的「设置 → Apple 账户 → iCloud」中关闭本应用的 iCloud 同步。</li>
+        <li><strong>诊断与统计数据：</strong>Firebase 采集的数据均为匿名技术数据，不与您的真实身份关联，并遵循服务商的数据保留周期自动过期清除。</li>
+        <li><strong>反馈邮件删除：</strong>如您希望删除此前发送给我们的支持邮件记录，可随时发邮件至 <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a> 提出请求，我们将在合理期限内处理。</li>
+      </ul>
+
+      <h2>8. 儿童隐私</h2>
+      <p>Overcut 面向全年龄段解谜玩家，我们不会有意收集 13 周岁（或您所在地区法定最低年龄，如韩国为 14 周岁、欧盟地区为 16 周岁）以下儿童的个人身份信息。如果您是家长或监护人，发现孩子在未经您同意的情况下通过邮件向我们提供了个人信息，请联系 <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a>，我们将及时删除相关信息。</p>
+
+      <h2>9. 隐私政策的更新</h2>
+      <p>随着产品功能演进或法律法规变化，我们可能会适时更新本隐私政策。更新后的版本将在本页面发布并标注最新生效日期；如涉及重大变更，我们会在应用内或版本更新说明中予以提示。</p>
+
+      <h2>10. 联系我们</h2>
+      <p>如果您对本隐私政策有任何疑问、建议或数据权利请求，请通过电子邮箱联系我们：<a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></p>
+    </article>
+
+    <!-- ==================== JAPANESE ==================== -->
+    <article id="lang-ja" class="lang-section" lang="ja">
+      <h1>Overcut プライバシーポリシー</h1>
+      <div class="meta">
+        <div><strong>施行日：</strong>2026年12月7日</div>
+        <div><strong>最終更新日：</strong>2026年12月7日</div>
+        <div><strong>対象アプリ：</strong>Overcut</div>
+        <div><strong>お問い合わせ：</strong><a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></div>
+      </div>
+
+      <p><strong>Overcut</strong> をお楽しみいただきありがとうございます。当アプリでは、お客様のプライバシーを尊重し、情報の取り扱いについて以下の通り定めます。</p>
+
+      <h2>1. 概要：アカウント不要・トラッキングなし</h2>
+      <ul>
+        <li>Overcut は<strong>アカウント登録やログインなし</strong>ですべてのコンテンツをご利用いただけます。</li>
+        <li>氏名、電話番号、正確な位置情報、連絡先、写真、カメラ、マイク、ヘルスケアデータなどの<strong>個人情報は収集いたしません</strong>。</li>
+        <li><strong>他社アプリやウェブサイトを横断するトラッキングは行わず</strong>、広告識別子（IDFA）へのアクセスや、第三者へのデータ販売も一切いたしません。</li>
+      </ul>
+
+      <h2>2. 収集する情報と利用目的</h2>
+      <p>アプリの安定稼働、不具合の修正、およびパズル難易度の調整を目的として、<strong>個人を特定できない匿名の技術データのみ</strong>を収集いたします。</p>
+
+      <h3>2.1 利用状況の分析（Firebase Analytics）</h3>
+      <ul>
+        <li><strong>収集する情報：</strong>チュートリアル進捗、ステージの開始・クリア・離脱、手数、クリア時間、星評価、ヒント・一手戻す・リセットの利用回数、テーマ切替、購入画面の表示・操作などの匿名操作ログ、Pro版の購入状況・ランク・累計クリア数（区分別）・アプリ言語・配信チャネルなどの非個人属性、および Firebase が自動処理する匿名アプリインスタンス ID・IP アドレスに基づくおおよその地域情報（国・都市レベル）。</li>
+        <li><strong>利用目的：</strong>難易度バランスの分析、操作性の改善、およびゲーム体験の品質向上のため。</li>
+      </ul>
+
+      <h3>2.2 アプリ内課金の利用状況（StoreKit &amp; Firebase Analytics）</h3>
+      <ul>
+        <li><strong>収集する情報：</strong>買い切り型アイテム（<code>Overcut Pro</code> など）の購入および「購入を復元」の匿名結果（成功・キャンセル・失敗）。</li>
+        <li><strong>決済の安全性：</strong>すべての決済処理は Apple（App Store / StoreKit）によって直接行われ、開発者がクレジットカード情報、請求先住所、Apple Account のパスワードを取得・保存することは一切ありません。</li>
+        <li><strong>利用目的：</strong>Pro版の購入状態確認、および購入・復元時のエラー調査のため。</li>
+      </ul>
+
+      <h3>2.3 クラッシュ・診断データ（Firebase Crashlytics）</h3>
+      <ul>
+        <li><strong>収集する情報：</strong>予期せぬクラッシュやエラー発生時のスタックトレース、端末モデル、OS バージョン、および発生時のプレイモード・ステージ番号。</li>
+        <li><strong>利用目的：</strong>不具合の原因特定とアプリの安定性向上のため。</li>
+      </ul>
+
+      <h2>3. 端末内保存と iCloud 同期</h2>
+      <ul>
+        <li><strong>端末内保存（<code>UserDefaults</code>）：</strong>ステージ進行状況、星評価、デイリーチャレンジ記録、エンドレスモード進捗、テーマ・サウンド設定、および Pro版の購入状態はお客様の端末内に保存されます。</li>
+        <li><strong>Apple iCloud 同期（<code>NSUbiquitousKeyValueStore</code>）：</strong>端末で iCloud が有効な場合、ゲーム進行状況や設定はお客様の個人 iCloud ストレージへ自動的に同期され、iPhone と iPad 間でシームレスに続きからプレイできます。これらのデータは <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Appleのプライバシーポリシー</a> に基づき Apple が管理しており、開発者がお客様の iCloud アカウントへ直接アクセスすることはできません。</li>
+      </ul>
+
+      <h2>4. 広告について</h2>
+      <ul>
+        <li>現在のバージョンの Overcut には<strong>第三者広告 SDK は組み込まれておらず、パーソナライズ広告は表示されません</strong>。</li>
+        <li>今後、第三者広告を導入する場合は、事前に本プライバシーポリシーを改定し、Apple の App Tracking Transparency（ATT）および関連法令に従って適切なご案内と同意取得を行います。</li>
+      </ul>
+
+      <h2>5. シェア機能とお問い合わせ</h2>
+      <ul>
+        <li><strong>プレイ記録カードのシェア：</strong>スコアやランクの共有画像は端末内で生成され、お客様が操作された際のみ iOS 標準の共有シート経由で送信されます。画像が外部サーバーへアップロードされることはありません。</li>
+        <li><strong>メールでのお問い合わせ：</strong><a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a> へご連絡いただいた場合、送信元メールアドレスおよびご記載いただいた情報（アプリバージョンや不具合の詳細など）は、お問い合わせへの返信およびサポート対応のみに使用いたします。</li>
+      </ul>
+
+      <h2>6. 第三者サービスプロバイダー</h2>
+      <p>当アプリでは、利用状況の分析、クラッシュ診断、決済、および同期のために以下の第三者サービスを利用しています。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>サービス名</th>
+              <th>提供元</th>
+              <th>利用目的</th>
+              <th>プライバシーポリシー</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Firebase Analytics</td>
+              <td>Google LLC</td>
+              <td>匿名の利用状況・操作分析</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシー</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase プライバシー</a></td>
+            </tr>
+            <tr>
+              <td>Firebase Crashlytics</td>
+              <td>Google LLC</td>
+              <td>クラッシュ診断・安定性向上</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシー</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase プライバシー</a></td>
+            </tr>
+            <tr>
+              <td>Apple StoreKit / iCloud</td>
+              <td>Apple Inc.</td>
+              <td>アプリ内課金処理・端末間同期</td>
+              <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Appleのプライバシーポリシー</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>7. データの保持とお客様の選択</h2>
+      <ul>
+        <li><strong>端末内データの削除：</strong>Overcut をアンインストールすると、端末内に保存されたすべてのゲームデータが削除されます。</li>
+        <li><strong>iCloud 同期の停止：</strong>iOS / iPadOS の「設定 → Apple Account → iCloud」から、いつでも本アプリの同期をオフにできます。</li>
+        <li><strong>分析・診断データ：</strong>Firebase により処理される匿名技術データは個人と紐づかず、サービス提供元の標準保持期間に従って自動的に削除されます。</li>
+        <li><strong>お問い合わせメールの削除：</strong>過去にお送りいただいたサポートメールの削除をご希望の場合は、<a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a> までご連絡ください。確認の上、速やかに対応いたします。</li>
+      </ul>
+
+      <h2>8. お子様のプライバシー</h2>
+      <p>Overcut は幅広い年齢層の方にお楽しみいただけるパズルゲームです。13歳未満（または韓国における14歳、欧州経済領域における16歳など、お住まいの地域の法定同意年齢未満）のお子様から意図的に個人情報を収集することはありません。保護者の方の同意なくお子様がメール等で個人情報を送信されたことが判明した場合は、<a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a> までご連絡ください。速やかに削除いたします。</p>
+
+      <h2>9. プライバシーポリシーの改定</h2>
+      <p>アプリの機能追加や法令の改正に伴い、本プライバシーポリシーを必要に応じて改定することがあります。改定後の内容は本ページに掲載し、最終更新日を更新いたします。</p>
+
+      <h2>10. お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問やデータに関するご要望は、下記メールアドレスまでご連絡ください：<a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></p>
+    </article>
+
+    <!-- ==================== KOREAN ==================== -->
+    <article id="lang-ko" class="lang-section" lang="ko">
+      <h1>Overcut 개인정보 처리방침</h1>
+      <div class="meta">
+        <div><strong>시행일:</strong> 2026년 12월 7일</div>
+        <div><strong>최종 수정일:</strong> 2026년 12월 7일</div>
+        <div><strong>적용 앱:</strong> Overcut</div>
+        <div><strong>문의 이메일:</strong> <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></div>
+      </div>
+
+      <p><strong>Overcut</strong>을 플레이해 주셔서 감사합니다. 저희는 이용자의 개인정보 보호를 소중히 여기며, 앱 이용 과정에서 정보가 어떻게 처리되는지 투명하게 안내해 드립니다.</p>
+
+      <h2>1. 요약: 회원가입 불필요, 추적 없음</h2>
+      <ul>
+        <li>Overcut은 <strong>회원가입이나 로그인 없이</strong> 모든 콘텐츠를 이용하실 수 있습니다.</li>
+        <li>이름, 전화번호, 정확한 위치 정보, 연락처, 사진, 카메라, 마이크, 건강 정보 등 <strong>개인을 식별할 수 있는 정보는 수집하지 않습니다</strong>.</li>
+        <li><strong>다른 앱이나 웹사이트를 넘나드는 추적(Tracking)을 하지 않으며</strong>, Apple 광고 식별자(IDFA)에 접근하거나 데이터를 제3자에게 판매하지 않습니다.</li>
+      </ul>
+
+      <h2>2. 수집하는 정보 및 이용 목적</h2>
+      <p>앱의 안정적인 운영, 오류 수정 및 퍼즐 난이도 개선을 위해 <strong>개인을 식별할 수 없는 익명의 기술 데이터만</strong> 제한적으로 수집합니다.</p>
+
+      <h3>2.1 이용 통계 및 상호작용 분석 (Firebase Analytics)</h3>
+      <ul>
+        <li><strong>수집 항목:</strong> 튜토리얼 진행, 스테이지 시작·클리어·종료, 이동 횟수, 소요 시간, 별점, 힌트·되돌리기·초기화 사용 횟수, 테마 변경, 결제 화면 조회·탭 등의 익명 이용 기록, Pro 잠금 해제 여부·등급·누적 클리어 수(구간별)·앱 언어·배포 채널 등의 비개인 속성, 그리고 Firebase가 기본 처리하는 익명 앱 인스턴스 ID 및 IP 기반의 대략적인 위치(국가·도시 수준).</li>
+        <li><strong>이용 목적:</strong> 난이도 밸런스 분석, 사용성 문제 파악 및 전반적인 게임 경험 개선.</li>
+      </ul>
+
+      <h3>2.2 결제 결과 정보 (StoreKit &amp; Firebase Analytics)</h3>
+      <ul>
+        <li><strong>수집 항목:</strong> 인앱 결제(예: 일회성 <code>Overcut Pro</code> 잠금 해제) 및 '구매 복원'의 익명 처리 결과(성공, 취소, 실패).</li>
+        <li><strong>결제 보안:</strong> 모든 결제 과정은 Apple App Store(StoreKit)에서 직접 처리되며, 개발자는 카드 번호, 청구지 주소 또는 Apple 계정 비밀번호를 <strong>수집하거나 저장하지 않습니다</strong>.</li>
+        <li><strong>이용 목적:</strong> Pro 혜택 적용 확인 및 결제·복원 오류 해결.</li>
+      </ul>
+
+      <h3>2.3 충돌 및 진단 데이터 (Firebase Crashlytics)</h3>
+      <ul>
+        <li><strong>수집 항목:</strong> 예기치 않은 충돌이나 오류 발생 시의 스택 트레이스, 기기 모델, OS 버전 및 발생 당시의 플레이 모드와 스테이지 번호.</li>
+        <li><strong>이용 목적:</strong> 오류 원인 파악 및 앱 안정성 향상.</li>
+      </ul>
+
+      <h2>3. 기기 내 저장 및 iCloud 동기화</h2>
+      <ul>
+        <li><strong>기기 내 저장(<code>UserDefaults</code>):</strong> 스테이지 진행도, 별점 기록, 일일 챌린지 연속 기록, 무한 모드 진행도, 테마·사운드 설정 및 Pro 잠금 해제 상태는 이용자의 기기 내부에 저장됩니다.</li>
+        <li><strong>Apple iCloud 동기화(<code>NSUbiquitousKeyValueStore</code>):</strong> 기기에서 iCloud가 활성화되어 있는 경우, 게임 진행도와 설정이 개인 iCloud 저장소를 통해 iPhone과 iPad 간에 자동으로 동기화됩니다. 해당 데이터는 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 개인정보 처리방침</a>에 따라 Apple이 관리하며, 개발자는 이용자의 iCloud 계정에 직접 접근할 수 없습니다.</li>
+      </ul>
+
+      <h2>4. 광고 안내</h2>
+      <ul>
+        <li>현재 버전의 Overcut에는 <strong>제3자 광고 SDK가 포함되어 있지 않으며, 맞춤형 제3자 광고를 표시하지 않습니다</strong>.</li>
+        <li>향후 버전에서 제3자 광고를 도입하게 될 경우, 사전에 본 개인정보 처리방침을 개정하고 Apple의 앱 추적 투명성(ATT) 및 관련 법령에 따라 고지 및 동의 절차를 준수하겠습니다.</li>
+      </ul>
+
+      <h2>5. 공유 및 고객 문의</h2>
+      <ul>
+        <li><strong>기록 공유 카드:</strong> 플레이 기록 및 랭크 공유 이미지는 기기 내에서 로컬로 생성되며, 이용자가 직접 공유를 선택할 때만 iOS 기본 공유 시트를 통해 전달됩니다. 이미지가 외부 서버로 전송되지 않습니다.</li>
+        <li><strong>이메일 문의:</strong> <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a>으로 문의하실 경우, 발신 이메일 주소와 제공해 주신 정보(앱 버전, 오류 내용 등)는 문의 답변 및 지원 목적으로만 이용됩니다.</li>
+      </ul>
+
+      <h2>6. 제3자 서비스 제공업체</h2>
+      <p>통계 분석, 충돌 진단, 결제 및 동기화를 위해 다음과 같은 제3자 서비스를 이용하고 있습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>서비스</th>
+              <th>제공업체</th>
+              <th>이용 목적</th>
+              <th>개인정보 처리방침</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Firebase Analytics</td>
+              <td>Google LLC</td>
+              <td>익명 이용 통계 및 상호작용 분석</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 개인정보</a></td>
+            </tr>
+            <tr>
+              <td>Firebase Crashlytics</td>
+              <td>Google LLC</td>
+              <td>충돌 진단 및 안정성 모니터링</td>
+              <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보</a> / <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 개인정보</a></td>
+            </tr>
+            <tr>
+              <td>Apple StoreKit / iCloud</td>
+              <td>Apple Inc.</td>
+              <td>인앱 결제 처리 및 기기 간 동기화</td>
+              <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 개인정보 처리방침</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>7. 데이터 보관 및 이용자의 권리</h2>
+      <ul>
+        <li><strong>로컬 데이터 삭제:</strong> Overcut 앱을 삭제하면 기기에 저장된 모든 로컬 게임 데이터가 제거됩니다.</li>
+        <li><strong>iCloud 동기화 해제:</strong> iOS/iPadOS의 <strong>설정 → Apple 계정 → iCloud</strong>에서 언제든지 본 앱의 동기화를 끌 수 있습니다.</li>
+        <li><strong>분석 및 진단 데이터:</strong> Firebase에서 처리되는 익명 기술 데이터는 개인 신원과 연결되지 않으며, 서비스 제공업체의 표준 보관 기간에 따라 자동으로 삭제됩니다.</li>
+        <li><strong>문의 이메일 삭제:</strong> 이전에 보내신 문의 이메일 기록의 삭제를 원하시면 <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a>으로 요청해 주세요. 확인 후 지체 없이 삭제하겠습니다.</li>
+      </ul>
+
+      <h2>8. 아동의 개인정보 보호</h2>
+      <p>Overcut은 모든 연령대가 즐길 수 있는 퍼즐 게임입니다. 저희는 만 14세 미만(또는 거주 지역의 법정 동의 연령, 예: 미국 만 13세·EEA 만 16세 미만) 아동의 개인정보를 고의로 수집하지 않습니다. 법정대리인의 동의 없이 아동이 이메일을 통해 개인정보를 제공한 사실을 인지하신 경우 <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a>으로 연락해 주시면 지체 없이 삭제하겠습니다.</p>
+
+      <h2>9. 개인정보 처리방침의 변경</h2>
+      <p>앱 기능 변경이나 관련 법령 개정에 따라 본 개인정보 처리방침이 수정될 수 있습니다. 변경 사항은 본 페이지에 게시되며 상단의 최종 수정일이 함께 갱신됩니다.</p>
+
+      <h2>10. 문의하기</h2>
+      <p>본 개인정보 처리방침에 대한 문의나 데이터 관련 요청이 있으시면 아래 이메일로 연락해 주세요: <a href="mailto:support.game127@gmail.com">support.game127@gmail.com</a></p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Overcut. All rights reserved.
+  </footer>
+
+  <script>
+    (function () {
+      const supported = ["en", "zh", "ja", "ko"];
+      const titles = {
+        en: "Overcut — Privacy Policy",
+        zh: "Overcut — 隐私政策",
+        ja: "Overcut — プライバシーポリシー",
+        ko: "Overcut — 개인정보 처리방침"
+      };
+
+      function detectLanguage() {
+        const params = new URLSearchParams(window.location.search);
+        const paramLang = (params.get("lang") || "").toLowerCase();
+        if (supported.includes(paramLang)) return paramLang;
+
+        const navLang = (navigator.language || "en").toLowerCase();
+        if (navLang.startsWith("zh")) return "zh";
+        if (navLang.startsWith("ja")) return "ja";
+        if (navLang.startsWith("ko")) return "ko";
+        return "en";
+      }
+
+      function setLanguage(lang) {
+        if (!supported.includes(lang)) lang = "en";
+
+        document.querySelectorAll(".lang-section").forEach((el) => {
+          el.classList.toggle("active", el.id === "lang-" + lang);
+        });
+
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.lang === lang);
+        });
+
+        document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+        document.title = titles[lang];
+      }
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const lang = btn.dataset.lang;
+          setLanguage(lang);
+          const url = new URL(window.location);
+          url.searchParams.set("lang", lang);
+          window.history.replaceState({}, "", url);
+        });
+      });
+
+      setLanguage(detectLanguage());
+    })();
+  </script>
+</body>
+</html>
